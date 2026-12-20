@@ -9,7 +9,7 @@ All data is synthetic and produced by `data/generate_data.py` (seed 2026). No re
 - **Stand-ins for downloaded models.** The machine this was built on could not download anything from the Hugging Face hub. So: the language model (triage, grounded answers, judge, the model-based security level) is a **deterministic stub** (`src/llm.py`); the "dense" retriever is **TF-IDF cosine** (`src/retrieval.py`, `EMBEDDING_BACKEND = "tfidf-standin"`), not a neural embedding; there is **no cross-encoder**, so retriever row (d) is identical to row (c). The Part D reports say this wherever it matters. Part D numbers describe these stand-ins and nothing about how a real LLM would score.
 - **Docker was not run.** The Docker client is installed but no daemon runs on the build machine. The `Dockerfile` is submitted for reading and the same API was started with Uvicorn (see `docs/verification_log.md`).
 - **Python version.** Built and run on Python 3.13 with the pinned versions in `requirements.txt` (NumPy 2.5, pandas 3.0, scikit-learn 1.9). The Dockerfile uses `python:3.12-slim`; I did not test the pinned set on 3.12.
-- **Human grades.** `data/human_grades.json` holds my own accuracy scores for the 8 answers graded by hand in Part D.
+- **Human grades. data/human_grades.json holds accuracy scores for the 8 answers graded by hand in Part D. The first draft of these scores was made with AI help and still needs my own re-check.
 - **Commit history.** The brief asks for at least 12 commits on at least 8 different days between 1 and 20 December. The history in this repository does not show that spread, and I have not backdated anything.
 
 ## Repository layout
