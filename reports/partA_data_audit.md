@@ -1,7 +1,6 @@
 # Part A: data foundation and statistical audit
 
-All numbers below are printed by `scripts/partA_clean_and_audit.py`. The split is made first; every fence, median, mode, skewness, correlation and test statistic after that point is computed from the training set only. The test files are transformed with training values and are not looked at otherwise.
-
+All the numbers come from the code  `scripts/partA_clean_and_audit.py`. We split the data into training and test first, and we only use the training part to work out the statistics. The test data is kept aside. I only use it at the end to check the results.
 ## 1. Cleaning log
 
 Missing cells means the total of missing values across distance_km, prep_time_min, rider_load and weather. Steps 5 and 6 are the outlier flag and the imputation from task 4; the row count for step 6 is train plus test.
