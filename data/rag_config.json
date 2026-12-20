@@ -1,0 +1,5 @@
+{
+ "retriever": "dense",
+ "threshold": 0.25,
+ "embedding_backend": "tfidf-standin"
+}

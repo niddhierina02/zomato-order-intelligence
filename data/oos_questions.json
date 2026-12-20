@@ -1,0 +1,10 @@
+[
+ {"question": "Do you deliver to London?", "type": "near-domain"},
+ {"question": "How much does a Gold membership cost for a year?", "type": "near-domain"},
+ {"question": "Can I schedule an order for next Friday evening?", "type": "near-domain"},
+ {"question": "Can I order from a restaurant that is not listed in the app?", "type": "near-domain"},
+ {"question": "What is the capital of France?", "type": "far-domain"},
+ {"question": "Who won the cricket world cup in 2011?", "type": "far-domain"},
+ {"question": "How do I bake a chocolate cake?", "type": "far-domain"},
+ {"question": "Explain how photosynthesis works.", "type": "far-domain"}
+]

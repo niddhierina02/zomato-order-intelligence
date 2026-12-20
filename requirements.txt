@@ -1,0 +1,19 @@
+# Python 3.12 (3.11 also fine). CPU build of PyTorch comes from the extra index below.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+shap==0.54.1
+torch==2.16.0
+joblib==1.6.0
+fastapi==0.168.3
+uvicorn==0.54.0
+pydantic==2.14.4
+httpx==0.29.0
+starlette==1.7.0
+chromadb==1.5.9
+rank-bm25==0.2.2
+langchain-text-splitters==1.2.0

@@ -1,0 +1,20 @@
+{
+ "mlp": {
+  "model": "PyTorch MLP",
+  "pr_auc": 0.2525792962158645,
+  "recall": 0.5796178343949044,
+  "precision": 0.19238900634249473,
+  "cost": 5706.521739130435,
+  "threshold": 0.62
+ },
+ "stage2": {
+  "model": "Stage 2: (e) XGBoost, scale_pos_weight",
+  "pr_auc": 0.3216495009486255,
+  "recall": 0.6178343949044586,
+  "precision": 0.2086021505376344,
+  "cost": 5317.7257525083605,
+  "threshold": 0.57
+ },
+ "params": 4545,
+ "stopped_epoch": 14
+}

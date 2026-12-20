@@ -1,0 +1,8 @@
+{
+ "threshold": 0.57,
+ "selected_on": "5-fold stratified out-of-fold probabilities, training set only",
+ "model": "(e) XGBoost, scale_pos_weight",
+ "cost_fn_inr": 120,
+ "cost_fp_inr": 15,
+ "oof_cost_per_1000": 5697.115384615385
+}

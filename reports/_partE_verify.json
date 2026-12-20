@@ -1,0 +1,8 @@
+{
+ "p50": 9.535479500073052,
+ "p95": 12.51054830029261,
+ "p99": 16.231676649890684,
+ "docker_built": false,
+ "gate_fail_output": "data-quality gate: FAIL\n   - constant feature(s): ['distance_km', 'dist_band']\nmodel gate: PASS\noutput gate: PASS\noverall: FAIL",
+ "n_requests": 200
+}

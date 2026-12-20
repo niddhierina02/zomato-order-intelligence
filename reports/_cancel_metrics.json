@@ -1,0 +1,33 @@
+{
+ "best": "(e) XGBoost, scale_pos_weight",
+ "threshold": 0.57,
+ "test_pr_auc": 0.3216495009486255,
+ "test_roc_auc": 0.7937901651491187,
+ "pos_rate_test": 0.06563545150501672,
+ "pos_rate_train": 0.06542642140468227,
+ "test_table": [
+  {
+   "model": "chosen threshold 0.57",
+   "TN": 1867,
+   "FP": 368,
+   "FN": 60,
+   "TP": 97,
+   "precision": 0.2086021505376344,
+   "recall": 0.6178343949044586,
+   "f1": 0.31189710610932475,
+   "cost_per_1000": 5317.7257525083605
+  },
+  {
+   "model": "default 0.5",
+   "TN": 1750,
+   "FP": 485,
+   "FN": 49,
+   "TP": 108,
+   "precision": 0.1821247892074199,
+   "recall": 0.6878980891719745,
+   "f1": 0.288,
+   "cost_per_1000": 5499.581939799331
+  }
+ ],
+ "sha256": "f05e3d1a2b46f2e9456d147d5c9afbb829183925ed207d312a940abd5de58b48"
+}
