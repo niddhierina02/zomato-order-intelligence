@@ -98,8 +98,7 @@ Data-quality audit:
 
 ### Test 1: clear versus rain weather
 
-Normality first. Shapiro-Wilk on 500 random orders per group: clear W = 0.9658, p = 2.17e-09; rain W = 0.9823, p = 9.23e-06. At least one sample departs from normality, so the rank-based Mann-Whitney U test is used instead of a t-test; with this sample size it is the safer choice and it does not rely on a bell-shaped distribution.
-
+I tested whether rain changes delivery time. On average a delivery takes 51.5 minutes in clear weather and 57.5 minutes in rain. The p-value is almost zero, much smaller than 0.05, so the difference is real. Rain slows deliveries, so weather must be in the model.
 - H0: delivery times in clear and rain weather have the same distribution (location).
 - H1: they differ.
 - Test: Mann-Whitney U; statistic = 5.217e+06; p-value = 3.27e-65; alpha = 0.05.
