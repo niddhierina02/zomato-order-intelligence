@@ -119,6 +119,7 @@ Because the normality check in test 1 did raise a concern, Kruskal-Wallis is the
 
 ### Test 3: payment mode and cancellation (chi-square)
 
+I tested whether payment mode is linked to cancellation. Cash on delivery has the highest cancel rate, 13.6%, and UPI has the lowest, about 5.0%. The p-value is far below 0.05, so the link is real. This does not prove that cash causes cancellations, because cash customers may differ in other ways, like distance. But payment mode is a useful feature for predicting cancellations.
 Observed counts:
 
 | payment_mode | 0 | 1 |
