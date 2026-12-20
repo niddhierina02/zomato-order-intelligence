@@ -70,7 +70,7 @@ Boolean masks over arrays, no row loops. The per-city percentages and the 5 by 3
 
 ## 5. Exploratory analysis (training set)
 
-Skewness before and after a log1p transform:
+Distance is the factor most linked to delivery time, with a correlation of 0.78. Prep time (0.37) and rider load (0.19) are weaker. Order value was very skewed because of a few large orders. A log transform brought the skew down from 10.58 to 0.67.:
 
 | variable | skew_raw | skew_log1p |
 |---|---|---|
