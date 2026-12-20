@@ -19,7 +19,7 @@ The 400 duplicates leave at step 1, the missing count jumps by 240 at step 2 bec
 
 ## 2. Split, outlier flag and imputation
 
-Stratified 80/20 split on `cancelled` with seed 42 gives 9,568 training and 2,392 test orders (cancellation rate 0.0654 and 0.0656). IQR fences on order_value_inr from the training set: Q1 = 404, Q3 = 1066, fences = [-589, 2059]. Flagged: **124** training rows and **30** test rows. They are kept, because Part C needs the extreme baskets.
+I split the 11,960 clean orders into two groups. 9,568 orders are for training, and the model learns from them. 2,392 orders are for testing, and I keep them aside to check the model at the end. In both groups about 6.5% of the orders were cancelled, so the two groups are fair. IQR fences on order_value_inr from the training set: Q1 = 404, Q3 = 1066, fences = [-589, 2059]. Flagged: **124** training rows and **30** test rows. They are kept, because Part C needs the extreme baskets.
 
 Imputation values (training only): medians distance_km 3.56, prep_time_min 18.2, rider_load 2; weather mode `clear`. Zero missing values remain in `train_imputed.csv` and `test_imputed.csv`, which is asserted in code. `train.csv` and `test.csv` keep their gaps so that the Part B pipelines can impute inside cross-validation.
 
