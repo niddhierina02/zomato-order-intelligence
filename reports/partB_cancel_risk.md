@@ -2,7 +2,9 @@
 
 ## 1. Framing and imbalance
 
-Positive class = `cancelled == 1`. Training: 626 positives out of 9,568 (0.0654). Test: 157 out of 2,392 (0.0656).
+Only about 6.5% of orders are cancelled, so a model that always says "not cancelled" is right 93.4% of the time but catches no cancellations. Accuracy alone is therefore misleading. A missed cancellation costs INR 120 and a false alarm costs INR 15, so I picked the cut-off by cost. The best cut-off is 0.57, which costs INR 5,318 per 1,000 orders, compared with INR 5,500 at 0.5.
+
+class = `cancelled == 1`. Training: 626 positives out of 9,568 (0.0654). Test: 157 out of 2,392 (0.0656).
 
 - A dummy that always says 'not cancelled' has **accuracy 0.9344** on the test set.
 - A no-skill classifier has a precision-recall AUC equal to the positive rate, **0.0656**.
