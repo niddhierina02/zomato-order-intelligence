@@ -2,7 +2,7 @@
 
 ## 1. Problem framing
 
-The product question is how long the customer will wait. I treat it as a supervised regression: target `delivery_time_min`, one row per order, and RMSE (in minutes) as the headline metric because large misses are what customers remember, and it is in the same unit as the target. The baseline predicts the training-set mean (53.92 min) for every order.
+I built a model to predict delivery time. If we always guess the average, we are wrong by about 14.75 minutes. My final model is wrong by about 5.58 minutes, which is 62.2% better.
 
 - Baseline RMSE on the test set (reporting only): **14.750 min**
 - Success criterion: final test RMSE at most 70% of that, i.e. **<= 10.325 min**
