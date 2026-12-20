@@ -25,8 +25,7 @@ Imputation values (training only): medians distance_km 3.56, prep_time_min 18.2,
 
 ## 3. Merge check and group tables
 
-The imputed training set was left-joined to restaurants (indicator `_merge_restaurant`) and to customers with `city` dropped from the customer side (indicator `_merge_customer`). No row was `left_only` in either.
-
+I joined the orders with the restaurant and customer tables, and every order found its match, so no row was lost. In Bengaluru, a delivery takes about 51.7 minutes in clear weather and 65.6 minutes in heavy rain. The cancel rate also goes up, from 5.9% to 16.4%. Delhi shows the same pattern. So bad weather is one reason for late and cancelled orders.
 Mean delivery time, order count and cancellation rate by city and weather:
 
 | city | weather | mean delivery (min) | orders | cancel rate |
