@@ -13,7 +13,7 @@ Accuracy rewards the model for ignoring the minority class, and ROC-AUC is domin
 
 ## 2. Leakage audit
 
-A plain logistic regression given `refund_issued` and `delivery_time_min` on top of the normal features reaches a test ROC-AUC of **0.9979** (reporting only), against 0.8070 without them. The jump is the label leaking back in. Both columns are written after the outcome, so they cannot exist when the order is placed. They are removed for everything below.
+Two columns, refund_issued and delivery_time_min, are only filled in after the order is finished. A model that sees them scores 0.998, which looks perfect, because they give away the answer. Without them the honest score is 0.807. I removed both columns, so the model only uses information available when the order is placed. This is called avoiding data leakage.
 
 | column | decision and reason |
 |---|---|
